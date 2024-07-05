@@ -83,7 +83,7 @@ Similar to release branches as they are also prepared for production releases, a
 - Must merge back into: `develop` and `main`
 - Naming convention: `hotfix-*`
 
-### Creating a hotfix branch
+#### Creating a hotfix branch
 Branch off from develop branch. With the previous release version in mind, bump the version for new release.
 ```bash
 $ git checkout -b hotfix-1.2.1 master
